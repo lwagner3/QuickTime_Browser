@@ -84,7 +84,7 @@ function playRandom() {
         browser.storage.local.set({
             timer: 0,
             game: games[gameNum],
-            // game:'stratagem'
+            // game:'timedstop',
             reset: true
         })
     })
