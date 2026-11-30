@@ -11,7 +11,7 @@ let alerted = false;
 
 //timedstop vars
 let pos = 87;
-let speed = 3.75;
+let speed = 3.125+(Math.random() * .75)
 
 //pemdas vars
 let mathInfo;
@@ -564,7 +564,7 @@ function clicked() {
             // console.log("HIT");
 
             popClick();
-            charge += 17;
+            charge += 20;
         }
     }
 }
